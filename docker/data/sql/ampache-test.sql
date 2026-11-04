@@ -86561,7 +86561,9 @@ INSERT INTO `search` VALUES
 (19,-1,'public',0,0,'[[\"myrating\",\"equal\",\"1\",null]]','Song 1*','AND',0,0,NULL,NULL,'System',NULL),
 (20,3,'public',0,0,'[[\"myplayed\",\"false\",\"\",null]]','Unplayed by me','AND',0,0,53,20669,'demo',NULL),
 (21,2,'public',0,0,'[[\"myrating\",\"gte\",\"3\",null]]','admin - 02/23/2021 14:36:44','AND',0,0,0,0,'admin',NULL),
-(22,4,'public',0,0,'[[\"myrating\",\"gte\",\"3\",null]]','user - 07/18/2024 11:54:12','AND',0,0,0,0,'user',NULL);
+(22,4,'public',0,0,'[[\"myrating\",\"gte\",\"3\",null]]','user - 07/18/2024 11:54:12','AND',0,0,0,0,'user',NULL),
+(100,4,'public',0,0,'[[\"title\",\"contains\",\"ZZZ_DELETE_ME_TEST_SMARTLIST\",null]]','ZZZ_DELETE_ME_TEST_SMARTLIST_json','AND',0,0,NULL,NULL,'user',NULL),
+(101,4,'public',0,0,'[[\"title\",\"contains\",\"ZZZ_DELETE_ME_TEST_SMARTLIST\",null]]','ZZZ_DELETE_ME_TEST_SMARTLIST_xml','AND',0,0,NULL,NULL,'user',NULL);
 /*!40000 ALTER TABLE `search` ENABLE KEYS */;
 UNLOCK TABLES;
 COMMIT;
@@ -86836,7 +86838,8 @@ INSERT INTO `song` VALUES
 (132,'/media/upload/user/Comfort Fit/Forget And Remember/15 - Hairy Crushed Nuts.mp3',4,21,9,1,2005,36,'Hairy Crushed Nuts',248806,44100,'vbr',8328099,267,15,'db672da0-963b-45a4-b3d8-23efc9c1953d',0,1,1626920259,1626919787,4,NULL,NULL,2,0,0,0,NULL),
 (133,'/media/upload/user/Comfort Fit/Forget And Remember/13 - Kurz Vor Danach Ganz ‘05.mp3',4,21,9,1,2005,36,'Kurz Vor Danach Ganz \'05',230429,44100,'vbr',7136353,247,13,'60ca3461-5f2b-4d0d-9cc5-ce79b358de7b',0,1,1626920258,1626919787,4,NULL,NULL,2,0,0,0,NULL),
 (134,'/media/upload/user/Comfort Fit/Forget And Remember/19 - Swabian Sound System.mp3',4,21,9,1,2005,36,'Swabian Sound System',244202,44100,'vbr',8594721,281,19,'8e993e63-ddf9-4603-a2c0-5d2f18efebce',0,1,1626920259,1626919787,4,NULL,NULL,2,0,0,0,NULL),
-(135,'/media/upload/user/Comfort Fit/Forget And Remember/14 - Emotional Draft.mp3',4,21,9,1,2005,36,'Emotional Draft',235925,44100,'vbr',11216864,379,14,'ab598f5a-4cbb-4ce0-a3ac-9de17026f528',0,1,1626920259,1626919787,4,NULL,NULL,2,0,0,1,NULL);
+(135,'/media/upload/user/Comfort Fit/Forget And Remember/14 - Emotional Draft.mp3',4,21,9,1,2005,36,'Emotional Draft',235925,44100,'vbr',11216864,379,14,'ab598f5a-4cbb-4ce0-a3ac-9de17026f528',0,1,1626920259,1626919787,4,NULL,NULL,2,0,0,1,NULL),
+(200,'/media/music/__ZZZ_DELETE_ME/ZZZ_DELETE_ME_TEST_SONG.mp3',1,2,1,1,2007,2,'ZZZ_DELETE_ME_TEST_SONG',64000,22050,'cbr',1000000,180,99,NULL,0,1,1614054288,1614054288,NULL,NULL,NULL,2,0,0,0,NULL);
 /*!40000 ALTER TABLE `song` ENABLE KEYS */;
 UNLOCK TABLES;
 COMMIT;
