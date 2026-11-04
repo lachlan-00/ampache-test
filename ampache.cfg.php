@@ -101,7 +101,7 @@ fallback_url = "http://localhost:8989"
 ; Hostname of your database
 ; For socket authentication, set the path to socket file (e.g. /var/run/mysqld/mysqld.sock)
 ; DEFAULT: localhost
-database_hostname = "/run/mysqld/mysqld.sock"
+database_hostname = "192.168.1.9"
 
 ; Port to use when connecting to your database
 ; DEFAULT: none
@@ -392,7 +392,7 @@ catalog_prefix_pattern = "The|An|A|Die|Das|Ein|Eine|Les|Le|La"
 ; Delete from disk
 ; This determines if catalog manager users can delete media from disk.
 ; DEFAULT: "false"
-;delete_from_disk = "true"
+delete_from_disk = "true"
 
 ; Catalog verify by time
 ; Only verify the files that have been modified since the last verify.
