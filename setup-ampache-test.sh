@@ -69,6 +69,10 @@ chmod 775 $AMPACHETESTDIR/docker/log
 
 chown $UID:33 $AMPACHETESTDIR/docker/media
 chmod 775 $AMPACHETESTDIR/docker/media
+# the web server user (group 33) creates a folder per podcast under here
+mkdir -p $AMPACHETESTDIR/docker/media/podcast
+chown -R $UID:33 $AMPACHETESTDIR/docker/media/podcast
+chmod -R 775 $AMPACHETESTDIR/docker/media/podcast
 
 chown $UID:33 $AMPACHETESTDIR/ampache/composer.json 
 chmod 775 $AMPACHETESTDIR/ampache/composer.json
@@ -90,6 +94,10 @@ chown $UID:33 $AMPACHETESTDIR/docker/log
 chmod 775 $AMPACHETESTDIR/docker/log
 chown $UID:33 $AMPACHETESTDIR/docker/media
 chmod 775 $AMPACHETESTDIR/docker/media
+# the web server user (group 33) creates a folder per podcast under here
+mkdir -p $AMPACHETESTDIR/docker/media/podcast
+chown -R $UID:33 $AMPACHETESTDIR/docker/media/podcast
+chmod -R 775 $AMPACHETESTDIR/docker/media/podcast
 
 chown $UID:33 $AMPACHETESTDIR/ampache
 chmod 775 $AMPACHETESTDIR/ampache
