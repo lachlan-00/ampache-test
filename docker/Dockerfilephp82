@@ -48,7 +48,6 @@ RUN     sh -c 'echo "Types: deb\n# http://snapshot.debian.org/archive/debian/202
           zip \
           unzip \
           git \
-    &&  update-alternatives --set php /usr/bin/php${PHPVERSION} \
     &&  phpenmod -v ${PHPVERSION} xml \
     &&  rm -rf /var/www/html/* /etc/apache2/sites-enabled/* /var/lib/apt/lists/* \
     &&  rm -rf /var/www /etc/apache2/sites-enabled/* /var/lib/apt/lists/* \

@@ -59,9 +59,6 @@ RUN     apt-get -q -q update \
           vorbis-tools \
           zip \
           unzip \
-    &&  update-alternatives --set php /usr/bin/php7.4 \
-    &&  update-alternatives --set phpize /usr/bin/phpize7.4 \
-    &&  update-alternatives --set php-config /usr/bin/php-config7.4 \
     &&  phpenmod -v 7.4 xml \
     &&  rm -rf /var/www/html/* /etc/apache2/sites-enabled/* /var/lib/apt/lists/* \
     &&  mkdir -p /var/run/mysqld \
@@ -83,10 +80,6 @@ RUN     apt-get -q -q update \
           software-properties-common \
           unzip \
     &&  apt-get -qq autoremove \
-    &&  pecl install xdebug \
-    &&  echo "zend_extension=$(find /usr/lib/php/ -name xdebug.so)" > /etc/php/7.4/apache2/conf.d/xdebug.ini \
-    &&  echo "xdebug.remote_enable=on" >> /etc/php/7.4/apache2/conf.d/xdebug.ini \
-    &&  echo "xdebug.remote_autostart=off" >> /etc/php/7.4/apache2/conf.d/xdebug.ini \
     &&  wget -q -O /usr/local/bin/composer https://getcomposer.org/download/latest-stable/composer.phar \
     &&  chmod +x /usr/local/bin/composer \
     &&  sh /usr/local/bin/create_mysql_admin_user.sh
