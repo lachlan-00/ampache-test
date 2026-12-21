@@ -9257,7 +9257,7 @@ CREATE TABLE `wanted` (
   `user` int(11) NOT NULL,
   `artist` int(11) DEFAULT NULL,
   `artist_mbid` varchar(36) DEFAULT NULL,
-  `mbid` varchar(36) CHARACTER SET utf8mb3 COLLATE utf8mb3_general_ci DEFAULT NULL,
+  `mbid` varchar(36) CHARACTER SET utf8mb3 COLLATE utf8mb3_unicode_ci DEFAULT NULL,
   `name` varchar(255) CHARACTER SET utf8mb3 COLLATE utf8mb3_general_ci DEFAULT NULL,
   `year` int(4) DEFAULT NULL,
   `date` int(11) unsigned NOT NULL DEFAULT 0,
